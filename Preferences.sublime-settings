@@ -1,0 +1,22 @@
+{
+	// VIM
+	ignored_packages: [
+		Rust,
+	],
+	vintage_start_in_command_mode: true,
+
+	font_face: Jetbrains Mono,
+	save_on_focus_lost: true,
+	highlight_line: true,
+	caret_style: phase,
+	line_padding_bottom: 11,
+	line_padding_top: 11, 
+	theme: Adaptive.sublime-theme,
+	color_scheme: Packages/Aura Theme Color/aura-theme.tmTheme,
+	translate_tabs_to_spaces: true,
+	trim_trailing_white_space_on_save: true,
+	word_wrap: false,
+	index_files: true,
+	/*translate_tabs_to_spaces: true,*/
+	tab_size: 2,
+}
